@@ -1,0 +1,32 @@
+# R session and IDE state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+Rplots.pdf
+
+# Package and cache directories
+renv/library/
+renv/staging/
+.cache/
+
+# Local environment and credentials
+.Renviron
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.swp
+
+# Phase 3 archival source files remain local and are not published.
+source_material/*
+!source_material/README.md
